@@ -1,10 +1,8 @@
-<p align="center"><strong>REED</strong></p>
+<a href="assets/reed-promo-20261024.mp4"><img src="assets/reed-hero-20261203.png" width="100%" alt="REED. Keep what was said. Just say it. It writes while you talk. Beside the headline, an iPhone recording at 0:42, with the transcript written in timed paragraphs and a stop button."></a>
 
-<h1 align="center">Catch the thought.<br>Keep the words.</h1>
+<p align="center"><b>A voice notebook for recordings you want to return to.</b></p>
 
-<p align="center">A voice notebook for recordings you want to return to.</p>
-
-<p align="center"><a href="#from-a-moment-to-a-notebook">Explore the experience</a> · <a href="#development-status">Development status</a></p>
+<p align="center"><a href="#from-a-moment-to-a-notebook">Explore the experience</a> · <a href="assets/reed-poster-20261203.png">Poster</a> · <a href="#development-status">Development status</a></p>
 
 <p align="center"><a href="assets/reed-promo-20261024.mp4"><img src="assets/reed-promo-20261024.gif" alt="REED film framed as a live transcript: words arrive grey and settle into ink beside timestamps, the phone hands real paragraphs into it, a clock runs past an hour, and it ends on a coral flood with the REED wordmark: What would you like to keep?" width="100%"></a></p>
 
