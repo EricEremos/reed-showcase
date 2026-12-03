@@ -2,7 +2,7 @@
 
 <p align="center"><b>A voice notebook for Mac and iPhone, for recordings you want to return to.<br>Press one button, talk, and read it back paragraph by paragraph.</b></p>
 
-<p align="center"><a href="assets/reed-film-20261203.mp4">▶ Watch the 20-second film</a> · <a href="assets/reed-film-20261203-9x16.mp4">Vertical cut</a> · <a href="assets/reed-poster-20261203.png">Poster</a> · <a href="#development-status">Development status</a></p>
+<p align="center"><a href="assets/reed-film-20261203.mp4">▶ Watch the 20-second film</a> · <a href="assets/reed-film-20261203-9x16.mp4">Vertical cut</a> · <a href="assets/reed-poster-20261203.png">Poster</a> · <a href="#availability">Availability</a></p>
 
 <p align="center"><a href="assets/reed-film-20261203.mp4"><img src="assets/reed-teaser-20261203.gif" width="100%" alt="Six seconds of the film: the REED library, a tap on the record button, and the listening screen counting 0:42 as the transcript fills in."></a></p>
 
@@ -30,9 +30,9 @@ Import an audio or video file, a REED recording, or a public media link. Recordi
 
 REED is an independent product project. I shape the recording and reading experience, design the interface and build the application, following a thought through its whole life in the app: capture, transcription, review and return.
 
-## Development status
+## Availability
 
-REED is in development for Mac and iPhone. A public download is not available, and cross-device sync remains a future direction. The source code is private.
+REED is in development for Mac and iPhone. A public download is not available, and cross-device sync remains a future direction.
 
 <details>
 <summary>About the film and the pictures</summary>
