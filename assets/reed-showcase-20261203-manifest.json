@@ -1,0 +1,42 @@
+{
+ "edition": "20261203 showcase",
+ "source_pictures": "",
+ "files": {
+  "reed-feature-1-20261203.png": {
+   "bytes": 351053,
+   "sha256": "4ec3a40ae8ab2ea0fc0e43972fce5fc551964f545e311d64522570e244332c2c"
+  },
+  "reed-feature-2-20261203.png": {
+   "bytes": 394538,
+   "sha256": "4703eed1598c6a539c8f06bb8fdbe81983039ca47b7b3f584f64d4bd1b0de2ef"
+  },
+  "reed-feature-3-20261203.png": {
+   "bytes": 383773,
+   "sha256": "4775fdaf050443fbe4742a1041631c3ae7782b673ca5dc225091e415e3ea9f97"
+  },
+  "reed-film-20261203-9x16.mp4": {
+   "bytes": 10091381,
+   "sha256": "1e61d387229efbed7a605043d3212f5a67b6f839ef7a2a690ee9814ded60100f"
+  },
+  "reed-film-20261203.mp4": {
+   "bytes": 9170894,
+   "sha256": "6bb44373703de29069fa9bf4b60a56a49bf60f6135666ff111b8e0ac0e5e5232"
+  },
+  "reed-hero-20261203.png": {
+   "bytes": 191370,
+   "sha256": "6388de86c564fd133e52fe049eff754167cfa54939eef376d837ed9e523df8cf"
+  },
+  "reed-poster-20261203.png": {
+   "bytes": 299109,
+   "sha256": "dc73200e2a6b0a04d202e1e981a70ccd5e35a529e4db9cf965d40473950847e8"
+  },
+  "reed-showcase-20261203-manifest.json": {
+   "bytes": 1182,
+   "sha256": "85558d7d5a28daba2c26c2dfbc1d89ea67ed4b852333cfa021d0ed315c4eaea1"
+  },
+  "reed-teaser-20261203.gif": {
+   "bytes": 2429423,
+   "sha256": "13bfda6ed09c0d28c620e9fad32e63d7a570c58947c0ba6293ab29919d3b3605"
+  }
+ }
+}
